@@ -1,0 +1,4 @@
+/home/romavolosh/Documents/make/build/CMakeFiles/calc.dir
+/home/romavolosh/Documents/make/build/CMakeFiles/calculator.dir
+/home/romavolosh/Documents/make/build/CMakeFiles/edit_cache.dir
+/home/romavolosh/Documents/make/build/CMakeFiles/rebuild_cache.dir
